@@ -1,0 +1,311 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+:root{
+    --heading-font-family:"Roboto", sans-serif;
+    --paragraph-font-family: "Poppins", sans-serif;
+    --heading-size:14px;
+    --paragraph-size:12px;
+    --heading-color:#222222;
+    --paragraph-color:#000000;
+    --price-color:#696969;
+    --price-font-size:14px;
+}
+.menu{
+    display:flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px;
+    padding:10px;
+}
+.menu .logo {
+    width:20%;
+}
+.logo img{
+    width:100%;
+    margin-left: 25px;
+}
+.menu .form {
+    width:40%;
+    height:40px;
+    line-height: 50px;
+    align-items: center;
+  
+}
+.form form {
+    width:100%;
+    border:1px soild #696969;
+    border-radius: 15px;
+    font-family: var(--paragraph-font-family);
+    color:var(--price-color);
+    font-size:var(--heading-size);
+}
+form input {
+    width:95%;
+    border:none;
+}
+form i {
+    width:5%;
+    margin-right: 10px;
+}
+.fonts{
+    margin-right: 25px;
+
+}
+.fonts img{
+    font-size: 16px;
+    color:var(--paragraph-color);
+    line-height: 28px;
+}
+.submenu{
+    list-style: none;
+    color:var(--paragraph-color);
+    font-size:17px;
+    font-weight: 500px;
+    gap:100px;
+    padding:10px;
+
+}
+.submenuitem h6{
+    font-size: 15px;
+    font-family: var(--paragraph-font-family);
+    padding-left: 35px;
+}
+.submenu a {
+    text-decoration: none;
+    color:var(--paragraph-color);
+}
+.downmenu{
+    position:relative;
+    display:flex;
+
+}
+.downmenub{
+    position:absolute;
+    top:100%;
+    left:0;
+    z-index:999;
+    display:none;
+    background-color: #ffffff;
+    width:650px;
+    height:560px;
+    gap: 20px;
+    padding:20px 10px;
+
+
+}
+.submenuitem ul li {
+    list-style: none;
+    line-height: 25px;
+    font-family: var(--paragraph-font-family);
+    font-size: 18px;
+}
+
+.downmenu:hover .downmenub{
+    display:flex;
+}
+.downmenuc{
+    position:absolute;
+    top:100%;
+    left:0;
+    z-index:999;
+    display:none;
+    background-color: #ffffff;
+    width:1100px;
+    height:560px;
+    gap: 20px;
+    padding:20px 10px;
+
+}
+.downmenu:hover .downmenuc{
+    display:flex;
+}
+
+.mobileitems ul li {
+    list-style: none;
+    font-family: var(--paragraph-font-family);
+    font-size: var(--paragraph-size);
+    color:var(--paragraph-color);
+    line-height: 30px;
+    background-color: #ffffff;
+}
+.circleproducts{
+    display:flex;
+    gap:20px;
+    margin-right: 50px;
+}
+.circleproducts h3{
+    font-family: var(--heading-font-family);
+    font-size: 20px;
+    font-weight: bold;
+    color:var(--heading-color);
+    padding-top: 35px;
+    margin-left: 100px;
+}
+.circleproducts p{
+    font-family: var(--paragraph-font-family);
+    font-size:16px;
+    font-weight: 300px;
+    color:var(--paragraph-color);
+    padding-top: 10px;
+    margin-left: 100px;
+}
+.circle1{
+
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_16_10th-july-25-rtw-thumbs-dupattas.jpg);
+    background-size: cover;
+    margin-left: 100px;
+}
+.circle2{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_168_3PDFW25V1143_999_3.jpg);
+    background-size: cover;
+     margin-left: 100px;
+}
+.circle3{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_137_2STSDW25V161_999_2.jpg);
+    background-size: cover;
+     margin-left: 100px;
+}
+.circle4{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_87_3PCDFW25V195_999_3.jpg);
+    background-size: cover;
+     margin-left: 100px;
+}
+.circle5{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_63_3PDFW25V1146_999_3.jpg);
+    background-size: cover;
+     margin-left: 100px;
+}
+.circle6{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/imgi_74_2STSDW25V159_999_2.jpg);
+    background-size: cover;
+     margin-left: 100px;
+}
+.circle7{
+    height: 200px;
+    width:200px;
+    border:1px soild #696969;
+    border-radius: 100%;
+    background-image: url(./Images/31st-july-25-Dropdown-woman.jpg);
+    background-size: cover;
+}
+.cardpics h3{
+    font-family: var(--heading-font-family);
+    color:var(--heading-color);
+    size:25px;
+    text-align: center;
+    margin-bottom: 30px;
+    text-decoration: underline;
+    
+}
+.cards img {
+    border-radius: 25px;
+}
+.cards p{
+    font-family: var(--paragraph-font-family);
+    font-size: var(--paragraph-size);
+    color:var(--paragraph-color);
+    text-align: center;
+    padding-top: 25px;
+    padding-right: 150px;
+}
+.subheading{
+    display:flex;
+    gap:80px;
+    margin-top: 30px;
+}
+.trendingcards img {
+    border-radius: 25px;
+}
+.trendingcards p{
+    font-family: var(--paragraph-font-family);
+    font-size: var(--paragraph-size);
+    color:var(--paragraph-color);
+    text-align: left;
+}
+.trendingcards h5 span{
+    font-family: var(--paragraph-font-family);
+    font-size: var(--paragraph-size);
+    font-weight: 500px;
+    color:var(--paragraph-color);
+    background-color: #9c9696;
+
+}
+.footer{
+    background-color: rgb(246, 246, 248);
+}
+.footeritems ul li{
+    list-style: none;
+    font-family: var(--paragraph-font-family);
+    font-size: 18px;
+    color:rgb(105, 100, 100);
+}
+.footeritems .icons{
+    padding-left: 120px;
+    font-size: 80px;
+    color:#222222;
+}
+.footeritems .paymenticons{
+    padding-left: 120px;
+    font-size: 120px;
+   
+}
+.formb{
+    border:2px solid #222222;
+    border-radius: 15px;
+    line-height:50px;
+    width:400px;
+    align-items: center;
+}
+.formb form input {
+    border:none;
+    font-family: var(--paragraph-font-family);
+    font-size: var(--paragraph-size);
+    color:var(--paragraph-color);
+    width:70%;
+    padding:10px;
+
+    
+}
+.formb form button {
+    
+    font-family: var(--paragraph-font-family);
+    font-size: 18px;
+    color:#9c9696;
+    background-color:#000000;
+    height:70px;
+    width:33%;
+    border-radius: 15px;
+    font-weight: 300;
+    margin:10px;
+
+
+}
